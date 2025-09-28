@@ -1,6 +1,5 @@
 # Your Gemini API key
-GOOGLE_API_KEY=AIzaSyA35-xqrjoEVcAILku8r3J53OCKcWMwYdc
-
+GOOGLE_API_KEY="your_api_key_here"
 # Models for different environments
 GEMINI_MODEL_TRIAL="gemini-1.5-flash"
 GEMINI_MODEL_PROD="gemini-1.5-pro"
