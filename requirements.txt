@@ -1,0 +1,24 @@
+# Core LangChain libraries for building the application
+langchain
+langchain-core
+langchain-community
+
+# Integration for using Google's Gemini models
+langchain-google-genai
+
+# Library for building stateful, multi-agent workflows
+langgraph
+
+# A lightweight vector database for Retrieval-Augmented Generation (RAG)
+chromadb
+
+# Tokenizer for managing text and token counts
+tiktoken
+
+# Document loader for extracting text from PDFs
+pypdf
+
+# Dependencies for the FastAPI service
+fastapi[all]
+uvicorn
+pydantic-settings

@@ -1,0 +1,10 @@
+# Your Gemini API key
+GOOGLE_API_KEY=AIzaSyA35-xqrjoEVcAILku8r3J53OCKcWMwYdc
+
+# Models for different environments
+GEMINI_MODEL_TRIAL="gemini-1.5-flash"
+GEMINI_MODEL_PROD="gemini-1.5-pro"
+
+# Define the current environment to use (e.g., 'trial' or 'prod')
+# This variable controls which model is loaded by the application.
+APP_ENV="trial"
